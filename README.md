@@ -10,13 +10,12 @@
 
 ### Building software that turns ideas into real-world impact.
 
-Backend developer with ~4 years designing business-critical systems on **Odoo 16, 17, 18 and 19** —
-custom modules, complex business logic, integrations and version migrations that keep companies running.
-I don't stop at ERP: I build where software meets the physical world.
+Backend developer with **~4 years** building business-critical systems on **Odoo 16–19**: custom modules, complex business logic, integrations and version migrations that keep companies running.
+I don't stop at ERP — I build where software meets the physical world.
 
-- 🚀 **Now building:** **Agrobot** — Odoo, robotics and computer vision working together for smarter agriculture.
-- 🧠 **Exploring:** FastAPI, scalable backend architectures, Machine Learning and computer vision (migrating to YOLO / Ultralytics).
-- 🤝 **Open to:** collaborating on ambitious projects in Python and Java Web.
+- 🚀 **Now building:** **Agrobot** *(private)* — Odoo + robotics + computer vision for smarter agriculture.
+- 🧠 **Exploring:** FastAPI, scalable backend architecture, and ML for vision (YOLO / Ultralytics).
+- 🤝 **Open to:** ambitious projects in Python and Java.
 - 🧱 **Off the clock:** big Lego fan — I like building things, one block at a time.
 - 📫 **Let's talk:** almoller622@gmail.com
 
