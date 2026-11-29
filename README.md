@@ -31,7 +31,7 @@ You can click the Preview link to take a look at your changes.
 
 <p align="center">
   <img src="./assets/factory-telemetry.svg" width="100%"
-       alt="Factory Telemetry — 652 contribuciones en los últimos 12 meses: 239 commits, 4 issues, 20 repos; un astronauta opera la consola mientras una caja de código avanza por la cinta" />
+       alt="Factory Telemetry — 652 contribuciones en los últimos 12 meses: 240 commits, 381 pull requests, 20 repos; un astronauta opera la consola mientras una caja de código avanza por la cinta" />
 </p>
 
 
