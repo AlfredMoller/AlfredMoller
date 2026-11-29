@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="t"><title id="t">Factory Telemetry: 652 contribuciones en 12 meses, 186 commits, 4 issues, 20 repos</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1672 941" width="1672" height="941" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="t"><title id="t">Factory Telemetry: 652 contribuciones en 12 meses, 239 commits, 4 issues, 20 repos</title><style>
 .bar{transform-box:fill-box;transform-origin:50% 100%;animation:rise 1s cubic-bezier(.3,.7,.4,1) both}
 @keyframes rise{from{transform:scaleY(.04)}}
 .package{offset-path:path('M -120 868.4 L 262 690.1');offset-rotate:0deg;offset-anchor:0 0;animation:ride 6s linear infinite}
@@ -55,6 +55,9 @@
 <path class="bar" style="animation-delay:0.66s" d="M1001 591 V454.5 Q1001 451.0 1004.5 451.0 H1032.5 Q1036 451.0 1036 454.5 V591 Z" fill="#8ef696" stroke="#131b26" stroke-width="1.4"><title>nov 2026: 83 contribuciones</title></path>
 </g></g>
 <g id="mission-title-fix"><rect x="1330.5" y="362" width="21" height="23" fill="#16202d"/><path d="M1333.5 365.5 H1338.1 V377.1 H1344.5 V381.5 H1333.5 Z" fill="#f2f4f7" stroke="#f2f4f7" stroke-width=".6" stroke-linejoin="round"/></g>
+<g id="mission-values-overlay" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="21.5" font-weight="800" fill="#ff9a3c" text-anchor="end">
+<rect x="1448" y="406" width="81" height="23" fill="#16202d"/><text id="mission-commits" x="1526" y="425.5">239</text>
+</g>
 </g>
 <g id="animated-details" pointer-events="none">
 <circle class="halo" style="animation-delay:0s" cx="596" cy="140" r="17" fill="#ffb347"/>
